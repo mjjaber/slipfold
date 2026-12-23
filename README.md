@@ -1,5 +1,7 @@
 # Slipfold
 
+**Play it:** https://mjjaber.github.io/slipfold/
+
 A momentum time trial in floating dark space, for phones, computers and gamepads. It runs in the browser and needs no installation and no build step.
 
 **The goal:** light all 38 lights in 11 regions, then fly through the turning cube at the far end, as fast as you can. Reaching the end is easy. Lighting everything, quickly, is not.
